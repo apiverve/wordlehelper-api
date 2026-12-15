@@ -1,6 +1,6 @@
 name: apiverve_wordlehelper
 description: "Wordle Helper is a Wordle solver API that finds possible 5-letter word solutions based on known letter positions, letters in wrong positions, and eliminated letters."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/wordlehelper?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/wordlehelper-api/tree/main/dart
 
